@@ -1,0 +1,1 @@
+{"id":"mochila-mostaza","demo":"back","name":"Mochila Girasol","price":"$ 112.000","desc":"Mochila urbana con cierre superior y dos bolsillos al frente.","depth":52,"lining":"#4b2a63","metal":"gold","twin":false,"parts":[{"t":"main","u0":0.14,"u1":0.86,"v":0.16},{"t":"zip","s":"f","u0":0.2,"v0":0.3,"u1":0.8,"v1":0.5},{"t":"zip","s":"f","u0":0.17,"v0":0.62,"u1":0.83,"v1":0.9}]}
